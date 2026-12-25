@@ -1,5 +1,90 @@
 {
-  "generated_at": "2026-12-25T02:38:44Z",
-  "rows": [],
-  "note": "ECB FX download failed"
+  "generated_at": "2026-12-25T09:33:33Z",
+  "rows": [
+    {
+      "ccy": "USD",
+      "pair": "USD/EUR",
+      "last": 1.0695,
+      "asof": "2026-12-24",
+      "chg7d": -0.3540482623684005
+    },
+    {
+      "ccy": "GBP",
+      "pair": "GBP/EUR",
+      "last": 0.83718,
+      "asof": "2026-12-24",
+      "chg7d": 0.03943359024916049
+    },
+    {
+      "ccy": "JPY",
+      "pair": "JPY/EUR",
+      "last": 173.21,
+      "asof": "2026-12-24",
+      "chg7d": -0.4082336706531575
+    },
+    {
+      "ccy": "BRL",
+      "pair": "BRL/EUR",
+      "last": 6.0418,
+      "asof": "2026-12-24",
+      "chg7d": -2.652101056973444
+    },
+    {
+      "ccy": "MXN",
+      "pair": "MXN/EUR",
+      "last": 21.322,
+      "asof": "2026-12-24",
+      "chg7d": 0.421523607676888
+    },
+    {
+      "ccy": "ZAR",
+      "pair": "ZAR/EUR",
+      "last": 18.9841,
+      "asof": "2026-12-24",
+      "chg7d": 0.5897376118011
+    },
+    {
+      "ccy": "TRY",
+      "pair": "TRY/EUR",
+      "last": 55.1905,
+      "asof": "2026-12-24",
+      "chg7d": 0.33341150506025485
+    },
+    {
+      "ccy": "INR",
+      "pair": "INR/EUR",
+      "last": 99.3505,
+      "asof": "2026-12-24",
+      "chg7d": 0.6198190168981599
+    },
+    {
+      "ccy": "IDR",
+      "pair": "IDR/EUR",
+      "last": 19709.66,
+      "asof": "2026-12-24",
+      "chg7d": -0.2844799804106901
+    },
+    {
+      "ccy": "PLN",
+      "pair": "PLN/EUR",
+      "last": 4.4243,
+      "asof": "2026-12-24",
+      "chg7d": -0.9226290448997809
+    },
+    {
+      "ccy": "HUF",
+      "pair": "HUF/EUR",
+      "last": 365.58,
+      "asof": "2026-12-24",
+      "chg7d": -0.7789387976658957
+    },
+    {
+      "ccy": "CZK",
+      "pair": "CZK/EUR",
+      "last": 24.493,
+      "asof": "2026-12-24",
+      "chg7d": -0.004082632481428039
+    }
+  ],
+  "source": "ECB EXR (SDMX-CSV)"
 }
